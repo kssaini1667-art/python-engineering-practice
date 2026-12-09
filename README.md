@@ -41,6 +41,11 @@ python-engineering-practice/
 
 ```bash
 python factorial.py
+python Dictionary.py
+python P2_sum.py
+python P3_prime.py
+python largest.py
+python palindrome.py
 ```
 
 Replace the filename to run another program.
